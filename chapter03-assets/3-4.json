@@ -1,0 +1,370 @@
+[
+  {
+    "repeat": 1,
+    "layout": "early",
+    "condition": "repeat",
+    "position": 0,
+    "marker": "VERSION-A",
+    "namespace": "book23-qwen_89b6645490-0-early-repeat",
+    "content": "[\n  {\"item_id\":\"材料项001\",\"object_id\":\"DOC-001\",\"version\":\"R2\",\"partition\":\"G2\"},\n  {\"item_id\":\"材料项002\",\"object_id\":\"DOC-002\",\"version\":\"R3\",\"partition\":\"G3\"},\n",
+    "answer_exact": false,
+    "usage": {
+      "prompt_tokens": 1470,
+      "total_tokens": 1534,
+      "completion_tokens": 64,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 1470
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 0,
+    "seconds": 2.0389997000456788,
+    "status": "complete"
+  },
+  {
+    "repeat": 1,
+    "layout": "early",
+    "condition": "repeat",
+    "position": 1,
+    "marker": "VERSION-A",
+    "namespace": "book23-qwen_89b6645490-0-early-repeat",
+    "content": "[\n  {\"item_id\": \"材料项001\", \"doc_id\": \"DOC-001\", \"version\": \"R2\", \"partition\": \"G2\"},\n  {\"item_id\": \"材料项002\", \"doc_id\": \"DOC-002\", \"",
+    "answer_exact": false,
+    "usage": {
+      "prompt_tokens": 1470,
+      "total_tokens": 1534,
+      "completion_tokens": 64,
+      "prompt_tokens_details": {
+        "cached_tokens": 1280,
+        "text_tokens": 1470
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 1280,
+    "seconds": 1.9395741000189446,
+    "status": "complete"
+  },
+  {
+    "repeat": 1,
+    "layout": "early",
+    "condition": "repeat",
+    "position": 2,
+    "marker": "VERSION-A",
+    "namespace": "book23-qwen_89b6645490-0-early-repeat",
+    "content": "{\"marker\":\"VERSION-A\"}",
+    "answer_exact": true,
+    "usage": {
+      "prompt_tokens": 1470,
+      "total_tokens": 1477,
+      "completion_tokens": 7,
+      "prompt_tokens_details": {
+        "cached_tokens": 1280,
+        "text_tokens": 1470
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 1280,
+    "seconds": 1.2132418000255711,
+    "status": "complete"
+  },
+  {
+    "repeat": 1,
+    "layout": "early",
+    "condition": "repeat",
+    "position": 3,
+    "marker": "VERSION-A",
+    "namespace": "book23-qwen_89b6645490-0-early-repeat",
+    "content": "[\n  {\"材料项\": \"001\", \"档案对象\": \"DOC-001\", \"版本\": \"R2\", \"归档分区\": \"G2\"},\n  {\"材料项\": \"002\", \"档案对象\": \"DOC-002\", \"版本\": \"",
+    "answer_exact": false,
+    "usage": {
+      "prompt_tokens": 1470,
+      "total_tokens": 1534,
+      "completion_tokens": 64,
+      "prompt_tokens_details": {
+        "cached_tokens": 1280,
+        "text_tokens": 1470
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 1280,
+    "seconds": 2.155946600018069,
+    "status": "complete"
+  },
+  {
+    "repeat": 1,
+    "layout": "late",
+    "condition": "repeat",
+    "position": 0,
+    "marker": "VERSION-A",
+    "namespace": "book23-qwen_89b6645490-0-late-repeat",
+    "content": "[\n  {\n    \"材料项\": \"001\",\n    \"档案对象\": \"DOC-001\",\n    \"版本\": \"R2\",\n    \"归档分区\": \"G2\"\n  },\n  {\n    \"材料项\": \"002\",",
+    "answer_exact": false,
+    "usage": {
+      "prompt_tokens": 1469,
+      "total_tokens": 1533,
+      "completion_tokens": 64,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 1469
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 0,
+    "seconds": 1.7854430000297725,
+    "status": "complete"
+  },
+  {
+    "repeat": 1,
+    "layout": "late",
+    "condition": "repeat",
+    "position": 1,
+    "marker": "VERSION-A",
+    "namespace": "book23-qwen_89b6645490-0-late-repeat",
+    "content": "[\n  {\"item\": \"材料项001\", \"doc_id\": \"DOC-001\", \"version\": \"R2\", \"partition\": \"G2\"},\n  {\"item\": \"材料项002\", \"doc_id\": \"DOC-002\", \"version\":",
+    "answer_exact": false,
+    "usage": {
+      "prompt_tokens": 1469,
+      "total_tokens": 1533,
+      "completion_tokens": 64,
+      "prompt_tokens_details": {
+        "cached_tokens": 1280,
+        "text_tokens": 1469
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 1280,
+    "seconds": 1.83117979997769,
+    "status": "complete"
+  },
+  {
+    "repeat": 1,
+    "layout": "late",
+    "condition": "repeat",
+    "position": 2,
+    "marker": "VERSION-A",
+    "namespace": "book23-qwen_89b6645490-0-late-repeat",
+    "content": "[\n  {\n    \"item_id\": \"材料项001\",\n    \"object_id\": \"DOC-001\",\n    \"version\": \"R2\",\n    \"partition\": \"G2\"\n  },\n  {\n    \"item_id\": \"材料项0",
+    "answer_exact": false,
+    "usage": {
+      "prompt_tokens": 1469,
+      "total_tokens": 1533,
+      "completion_tokens": 64,
+      "prompt_tokens_details": {
+        "cached_tokens": 1280,
+        "text_tokens": 1469
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 1280,
+    "seconds": 1.7642075999756344,
+    "status": "complete"
+  },
+  {
+    "repeat": 1,
+    "layout": "late",
+    "condition": "repeat",
+    "position": 3,
+    "marker": "VERSION-A",
+    "namespace": "book23-qwen_89b6645490-0-late-repeat",
+    "content": "{\"marker\":\"VERSION-A\"\n}",
+    "answer_exact": true,
+    "usage": {
+      "prompt_tokens": 1469,
+      "total_tokens": 1478,
+      "completion_tokens": 9,
+      "prompt_tokens_details": {
+        "cached_tokens": 1280,
+        "text_tokens": 1469
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 1280,
+    "seconds": 1.5363012999878265,
+    "status": "complete"
+  },
+  {
+    "repeat": 1,
+    "layout": "early",
+    "condition": "change",
+    "position": 0,
+    "marker": "VERSION-A",
+    "namespace": "book23-qwen_89b6645490-0-early-change",
+    "content": "[\n  {\"item_id\": \"材料项001\", \"object_id\": \"DOC-001\", \"version\": \"R2\", \"partition\": \"G2\"},\n  {\"item_id\": \"材料项002\", \"object_id\": \"DOC-002\", \"",
+    "answer_exact": false,
+    "usage": {
+      "prompt_tokens": 1470,
+      "total_tokens": 1534,
+      "completion_tokens": 64,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 1470
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 0,
+    "seconds": 1.8022484999964945,
+    "status": "complete"
+  },
+  {
+    "repeat": 1,
+    "layout": "early",
+    "condition": "change",
+    "position": 1,
+    "marker": "VERSION-B",
+    "namespace": "book23-qwen_89b6645490-0-early-change",
+    "content": "[\n  {\"item\": \"材料项001\", \"doc_id\": \"DOC-001\", \"version\": \"R2\", \"partition\": \"G2\"},\n  {\"item\": \"材料项002\", \"doc_id\": \"DOC-002\", \"version\":",
+    "answer_exact": false,
+    "usage": {
+      "prompt_tokens": 1470,
+      "total_tokens": 1534,
+      "completion_tokens": 64,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 1470
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 0,
+    "seconds": 1.7529902000096627,
+    "status": "complete"
+  },
+  {
+    "repeat": 1,
+    "layout": "early",
+    "condition": "change",
+    "position": 2,
+    "marker": "VERSION-C",
+    "namespace": "book23-qwen_89b6645490-0-early-change",
+    "content": "[\n  {\"item_id\": \"材料项001\", \"doc_id\": \"DOC-001\", \"version\": \"R2\", \"partition\": \"G2\"},\n  {\"item_id\": \"材料项002\", \"doc_id\": \"DOC-002\", \"",
+    "answer_exact": false,
+    "usage": {
+      "prompt_tokens": 1470,
+      "total_tokens": 1534,
+      "completion_tokens": 64,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 1470
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 0,
+    "seconds": 1.803611000010278,
+    "status": "complete"
+  },
+  {
+    "repeat": 1,
+    "layout": "early",
+    "condition": "change",
+    "position": 3,
+    "marker": "VERSION-D",
+    "namespace": "book23-qwen_89b6645490-0-early-change",
+    "content": "[\n  {\"item\": \"材料项001\", \"doc\": \"DOC-001\", \"version\": \"R2\", \"partition\": \"G2\"},\n  {\"item\": \"材料项002\", \"doc\": \"DOC-002\", \"version\": \"R",
+    "answer_exact": false,
+    "usage": {
+      "prompt_tokens": 1470,
+      "total_tokens": 1534,
+      "completion_tokens": 64,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 1470
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 0,
+    "seconds": 1.7150598999578506,
+    "status": "complete"
+  },
+  {
+    "repeat": 1,
+    "layout": "late",
+    "condition": "change",
+    "position": 0,
+    "marker": "VERSION-A",
+    "namespace": "book23-qwen_89b6645490-0-late-change",
+    "content": "[\n  {\"item\": \"材料项001\", \"doc_id\": \"DOC-001\", \"version\": \"R2\", \"partition\": \"G2\"},\n  {\"item\": \"材料项002\", \"doc_id\": \"DOC-002\", \"version\":",
+    "answer_exact": false,
+    "usage": {
+      "prompt_tokens": 1469,
+      "total_tokens": 1533,
+      "completion_tokens": 64,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 1469
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 0,
+    "seconds": 1.8542629999574274,
+    "status": "complete"
+  },
+  {
+    "repeat": 1,
+    "layout": "late",
+    "condition": "change",
+    "position": 1,
+    "marker": "VERSION-B",
+    "namespace": "book23-qwen_89b6645490-0-late-change",
+    "content": "{\"marker\":\"VERSION-B\"}",
+    "answer_exact": true,
+    "usage": {
+      "prompt_tokens": 1469,
+      "total_tokens": 1476,
+      "completion_tokens": 7,
+      "prompt_tokens_details": {
+        "cached_tokens": 1280,
+        "text_tokens": 1469
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 1280,
+    "seconds": 1.3731481999857351,
+    "status": "complete"
+  },
+  {
+    "repeat": 1,
+    "layout": "late",
+    "condition": "change",
+    "position": 2,
+    "marker": "VERSION-C",
+    "namespace": "book23-qwen_89b6645490-0-late-change",
+    "content": "{\"marker\":\"VERSION-C\"}",
+    "answer_exact": true,
+    "usage": {
+      "prompt_tokens": 1469,
+      "total_tokens": 1476,
+      "completion_tokens": 7,
+      "prompt_tokens_details": {
+        "cached_tokens": 1280,
+        "text_tokens": 1469
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 1280,
+    "seconds": 1.2276251000002958,
+    "status": "complete"
+  },
+  {
+    "repeat": 1,
+    "layout": "late",
+    "condition": "change",
+    "position": 3,
+    "marker": "VERSION-D",
+    "namespace": "book23-qwen_89b6645490-0-late-change",
+    "content": "[\n  {\"item\": \"材料项001\", \"doc_id\": \"DOC-001\", \"version\": \"R2\", \"partition\": \"G2\"},\n  {\"item\": \"材料项002\", \"doc_id\": \"DOC-002\", \"version\":",
+    "answer_exact": false,
+    "usage": {
+      "prompt_tokens": 1469,
+      "total_tokens": 1533,
+      "completion_tokens": 64,
+      "prompt_tokens_details": {
+        "cached_tokens": 1280,
+        "text_tokens": 1469
+      },
+      "completion_tokens_details": {}
+    },
+    "hit": 1280,
+    "seconds": 2.0088350999867544,
+    "status": "complete"
+  }
+]
